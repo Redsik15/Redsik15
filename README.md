@@ -73,6 +73,25 @@ Mi portfolio bilingüe con videos de los proyectos, tema claro/oscuro y CV desca
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/Redsik15/turnos-api"><img src="assets/turnos-api.jpg" alt="Turnos API"></a>
+
+### [Turnos API](https://github.com/Redsik15/turnos-api)
+API REST de reservas de turnos con roles (admin, profesional, cliente), login JWT y reglas de agenda. PostgreSQL impide los turnos superpuestos con una restricción `EXCLUDE`. 110 tests con Testcontainers y CI en GitHub Actions.
+
+`Java 21` `Spring Boot 4` `Spring Security` `PostgreSQL` `Flyway` `Testcontainers` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### 📂 Más proyectos
+- [**sigeru-showroom**](https://github.com/Redsik15/sigeru-showroom): documentación completa de SiGeRU, con video y diagramas.
+- [**Todos mis repositorios**](https://github.com/Redsik15?tab=repositories)
+
+</td>
+</tr>
 </table>
 
 ---
@@ -93,6 +112,7 @@ Mi portfolio bilingüe con videos de los proyectos, tema claro/oscuro y CV desca
 
 **Frameworks y librerías**
 
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -112,6 +132,7 @@ Integro IA en mis apps (Chess Coach usa la API de Claude para redactar los infor
 
 **Bases de datos**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white)
 
