@@ -47,7 +47,7 @@ Plataforma web de gestión de residuos urbanos: los vecinos reportan contenedore
 ### [Chess Coach](https://github.com/Redsik15/chess-coach)
 Entrenador personal para chess.com: analiza tus partidas con Stockfish, encuentra tus errores repetidos y te arma ejercicios con tus propias posiciones. Organizado como un equipo de agentes, con 80 tests y CI.
 
-`Node.js` `Express` `Stockfish` `chess.js` `SSE` `GitHub Actions`
+`Node.js` `Express` `Stockfish` `chess.js` `Claude API` `SSE` `GitHub Actions`
 
 </td>
 </tr>
@@ -100,6 +100,15 @@ Mi portfolio bilingüe con videos de los proyectos, tema claro/oscuro y CV desca
 ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
 ![WinForms](https://img.shields.io/badge/WinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Java Swing](https://img.shields.io/badge/Java%20Swing-5382A1?style=flat-square&logo=openjdk&logoColor=white)
+
+**Inteligencia artificial**
+
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-191919?style=flat-square&logo=anthropic&logoColor=white)
+![AI agents](https://img.shields.io/badge/Agentes%20de%20IA-6D28D9?style=flat-square)
+![Whisper](https://img.shields.io/badge/Whisper%20%C2%B7%20TTS-412991?style=flat-square)
+
+Integro IA en mis apps (Chess Coach usa la API de Claude para redactar los informes del entrenador) y trabajo con desarrollo asistido por IA y equipos de agentes. *I integrate AI into my apps and work with AI-assisted development and agent teams.*
 
 **Bases de datos**
 
