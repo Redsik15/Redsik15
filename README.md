@@ -79,20 +79,25 @@ Mi portfolio bilingüe con videos de los proyectos, tema claro/oscuro y CV desca
 <a href="https://github.com/Redsik15/turnos-api"><img src="assets/turnos-api.jpg" alt="Turnos API"></a>
 
 ### [Turnos API](https://github.com/Redsik15/turnos-api)
-API REST de reservas de turnos con roles (admin, profesional, cliente), login JWT y reglas de agenda. PostgreSQL impide los turnos superpuestos con una restricción `EXCLUDE`. 110 tests con Testcontainers y CI en GitHub Actions.
+API REST de reservas de turnos con roles (admin, profesional, cliente), login JWT y reglas de agenda. PostgreSQL impide los turnos superpuestos con una restricción `EXCLUDE`. 121 tests con Testcontainers, métricas para Prometheus y CI en GitHub Actions.
 
 `Java 21` `Spring Boot 4` `Spring Security` `PostgreSQL` `Flyway` `Testcontainers` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-### 📂 Más proyectos
-- [**sigeru-showroom**](https://github.com/Redsik15/sigeru-showroom): documentación completa de SiGeRU, con video y diagramas.
-- [**Todos mis repositorios**](https://github.com/Redsik15?tab=repositories)
+<a href="https://github.com/Redsik15/homelab-monitoring"><img src="assets/homelab-monitoring.jpg" alt="Homelab Monitoring"></a>
+
+### [Homelab Monitoring](https://github.com/Redsik15/homelab-monitoring)
+Stack de observabilidad para un servidor casero con un solo `docker compose`: métricas, disponibilidad y TLS, logs centralizados y 11 alertas con runbook. 6 dashboards de Grafana hechos a mano y guía de despliegue en Rocky Linux.
+
+`Prometheus` `Grafana` `Loki` `Alertmanager` `Docker Compose` `Rocky Linux`
 
 </td>
 </tr>
 </table>
+
+📂 Más: [**sigeru-showroom**](https://github.com/Redsik15/sigeru-showroom) (documentación completa de SiGeRU) · [todos mis repositorios](https://github.com/Redsik15?tab=repositories)
 
 ---
 
@@ -141,6 +146,8 @@ Integro IA en mis apps (Chess Coach usa la API de Claude para redactar los infor
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Rocky Linux](https://img.shields.io/badge/Rocky%20Linux-10B981?style=flat-square&logo=rockylinux&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
