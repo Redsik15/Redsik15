@@ -64,12 +64,12 @@ Con un clic o un atajo cambia Windows entre Gaming, Estudio y Normal: energía, 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://redsik15.github.io/giulianocrottis-portfolio/"><img src="assets/portfolio.jpg" alt="Portfolio"></a>
+<a href="https://github.com/Redsik15/asistente-rag"><img src="assets/asistente-rag.jpg" alt="Asistente RAG"></a>
 
-### [Portfolio](https://github.com/Redsik15/giulianocrottis-portfolio)
-Mi portfolio bilingüe con videos de los proyectos, tema claro/oscuro y CV descargable. Se publica solo en GitHub Pages.
+### [Asistente RAG](https://github.com/Redsik15/asistente-rag)
+Chat que responde preguntas sobre la documentación de mis proyectos citando la fuente exacta. Búsqueda híbrida (pgvector + texto completo con RRF), respuestas en streaming con la API de Claude y evaluación con recall@k y MRR.
 
-`React` `Vite` `CSS` `GitHub Actions`
+`Python` `FastAPI` `PostgreSQL` `pgvector` `API de Claude` `Docker`
 
 </td>
 </tr>
@@ -97,7 +97,7 @@ Stack de observabilidad para un servidor casero con un solo `docker compose`: m�
 </tr>
 </table>
 
-📂 Más: [**sigeru-showroom**](https://github.com/Redsik15/sigeru-showroom) (documentación completa de SiGeRU) · [todos mis repositorios](https://github.com/Redsik15?tab=repositories)
+📂 Más: [**portfolio**](https://github.com/Redsik15/giulianocrottis-portfolio) (React + Vite, bilingüe, en GitHub Pages) · [**sigeru-showroom**](https://github.com/Redsik15/sigeru-showroom) (documentación completa de SiGeRU) · [todos mis repositorios](https://github.com/Redsik15?tab=repositories)
 
 ---
 
@@ -106,6 +106,7 @@ Stack de observabilidad para un servidor casero con un solo `docker compose`: m�
 **Lenguajes**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -118,6 +119,7 @@ Stack de observabilidad para un servidor casero con un solo `docker compose`: m�
 **Frameworks y librerías**
 
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
